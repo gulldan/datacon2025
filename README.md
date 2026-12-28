@@ -10,7 +10,7 @@ How well can molecular descriptors predict the activity of a compound against CO
 
 ## What the models learned
 
-The [training report](data/model_results/training_report.txt) covers 674 features, 2,928 training examples and 733 test examples. Random Forest came closest to the baseline. All four test R² values were negative, so on this split even the best model had a higher squared error than simply predicting the test set mean for every example.
+I [compared four regression models](https://github.com/gulldan/datacon2025/commit/128d0e3ad254c43d52b4271f14bae71b5443c590) on the same 733 test examples and saved the metrics as CSV. The [training report](data/model_results/training_report.txt) lists 674 features and 2,928 training examples. Random Forest came closest to the baseline. All four test R² values were negative, so on this split even the best model had a higher squared error than simply predicting the test set mean for every example.
 
 | Model | Test R² |
 | --- | ---: |
