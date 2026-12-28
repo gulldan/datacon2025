@@ -4,7 +4,9 @@
 
 How well can molecular descriptors predict the activity of a compound against COX-2? I explored this question in four DataCon assignments. The repository includes the notebooks, the data behind the charts and the results of a comparison between four models.
 
-For the team hackathon project, see [datacon2025hack](https://github.com/gulldan/datacon2025hack).
+![The saved Plotly charts compare row counts on the left and column counts on the right. Some tables have twice as many rows as the input.](docs/preview/tables.png)
+
+**Why do some bars reach 7,322?** The [original chart](data/descriptors/visualizations/dataset_sizes.html) counts rows. Some intermediate tables contain twice the 3,661 rows of the input. The [training split](data/model_results/training_report.txt) still totals 3,661 examples. Counting rows in a feature table alone would overstate the sample size.
 
 ## What the models learned
 
@@ -44,3 +46,6 @@ PY
 ```
 
 The notebooks use the [project environment](pyproject.toml) with Python 3.13 or later. Most assignment descriptions and reports are in Russian.
+
+
+For the team hackathon project, see [datacon2025hack](https://github.com/gulldan/datacon2025hack).
